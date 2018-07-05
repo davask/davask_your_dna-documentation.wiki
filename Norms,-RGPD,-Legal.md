@@ -8,7 +8,11 @@ src: https://www.cnil.fr/fr/rgpd-exemples-de-mentions-dinformation
 
 ## Cookies
 
-description
+In order to make cookie compatible with GDPR rules, you can use https://opt-out.ferank.eu, service used by  [C.N.I.L.](https://www.cnil.fr/en/home) website.
+
+### How to
+
+
 
 Note: 
 
