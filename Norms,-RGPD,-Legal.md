@@ -21,6 +21,10 @@ Assuming your website domain name is `my.web.site`.
 - Once all services setup, click on Install button under https://opt-out.ferank.eu/pro/#manage
 - follow step to install on your website
 
+OR 
+
+- https://cookieconsent.insites.com/
+
 Note: 
 
 src: https://www.cnil.fr/fr/solutions-centralisees-de-recueil-de-consentement-aux-cookies-les-gestionnaires-de-tag
