@@ -45,33 +45,12 @@ Relationship between clients & vendor
 ## General
 - all pages under HTTPS
 
-## HTML/CSS
-Follow up tehcnical validation from W3C & https://checklists.opquast.com/fr/
-Web standard W3C for browser, platform compatibility based on XHTM5 + CSS3
-Check based on https://validator.w3.org/ + Documentation as proof
+## Norms
 
-## Design
-Responsive Design / adaptive design
-
-## Communication
-https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000636232
-- trace all communication between civil and public organization with timestamp 
-- Send an automatic message for any incoming email to civils from public organization
-- TSL certificat required and furnished by Server vendor
-
-## Forms
-- forms can only be accessible form HTTPS area
-- Indicate who to contact for any data management
-
-## Newsletter
-- subscribe verification available
-- Unsubscribe link 
-
-## Accessibility https://wordpress.org/plugins/wp-accessibility/
-- https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000809647
-- "les services de communication publique en ligne des services de l'État, des collectivités territoriales et des établissements publics qui en dépendent doivent être accessibles aux personnes handicapées"
-- RGAA under SGMAP define the rules to respect :  AA + A level from RGAA version 3 https://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html
-- test based on 10 pages with proof
+### HTML/CSS
+- Follow up tehcnical validation from W3C & https://checklists.opquast.com/fr/
+- Web standard W3C for browser, platform compatibility based on XHTM5 + CSS3
+- Check based on https://validator.w3.org/ + Documentation as proof
 
 ## Chart
 follows up rules based on W3C, RGI, RGAA, RGS : http://references.modernisation.gouv.fr/charte-internet-de-letat
@@ -79,7 +58,34 @@ follows up rules based on W3C, RGI, RGAA, RGS : http://references.modernisation.
 - homogeneity of visual codes & navigations
 - Improvement of content conception & edition for the administration
 
-## RGS
-https://www.ssi.gouv.fr/entreprise/reglementation/confiance-numerique/le-referentiel-general-de-securite-rgs/
-https://www.ssi.gouv.fr/uploads/IMG/pdf/NP_Securite_Web_NoteTech.pdf
+### Design
+- Responsive Design / adaptive design
 
+## Legals
+
+### Communication
+https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000636232
+- trace all communication between civil and public organization with timestamp 
+- Send an automatic message for any incoming email to civils from public organization
+- TSL certificat required and furnished by Server vendor
+
+### Forms
+- forms can only be accessible form HTTPS area
+- Indicate who to contact for any data management
+
+**Gov specific**
+### RGS
+- https://www.ssi.gouv.fr/entreprise/reglementation/confiance-numerique/le-referentiel-general-de-securite-rgs/
+- https://www.ssi.gouv.fr/uploads/IMG/pdf/NP_Securite_Web_NoteTech.pdf
+
+## GDPR
+
+### Newsletter
+- subscribe verification available
+- Unsubscribe link 
+
+### Accessibility https://wordpress.org/plugins/wp-accessibility/
+- https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000809647
+- "les services de communication publique en ligne des services de l'État, des collectivités territoriales et des établissements publics qui en dépendent doivent être accessibles aux personnes handicapées"
+- RGAA under SGMAP define the rules to respect :  AA + A level from RGAA version 3 https://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html
+- test based on 10 pages with proof
