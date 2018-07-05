@@ -3,13 +3,15 @@
 description
 
 Note: 
-src:
+
+src: https://www.cnil.fr/fr/rgpd-exemples-de-mentions-dinformation
 
 ## Cookies
 
 description
 
 Note: 
+
 src: https://www.cnil.fr/fr/solutions-centralisees-de-recueil-de-consentement-aux-cookies-les-gestionnaires-de-tag
 
 ## Forms
