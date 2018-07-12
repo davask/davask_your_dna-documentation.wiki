@@ -11,3 +11,11 @@
 - [x] Create MySQL database?
 - [ ] Setup spam filtering?
 - [x] Enable AWstats reporting?
+
+## IP address and forwarding
+
+[...]
+
+External IP address
+
+- [x] Same as real address
