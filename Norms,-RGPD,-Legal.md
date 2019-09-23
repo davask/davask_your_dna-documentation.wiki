@@ -12,17 +12,6 @@ In order to make cookie compatible with GDPR rules, you can use https://opt-out.
 
 ### Installation
 
-Assuming your website domain name is `my.web.site`.
-
-- signup/signin https://opt-out.ferank.eu/en/pro/
-- once logged go to https://opt-out.ferank.eu/pro/#manage and Click `Add a website`
-- enter url url `https://my.web.site/` and submit
-- click on `0 services` button > Add services > add all required services and fill the forms
-- Once all services setup, click on Install button under https://opt-out.ferank.eu/pro/#manage
-- follow step to install on your website
-
-OR 
-
 - https://cookieconsent.insites.com/
 
 Note: 
